@@ -1,7 +1,6 @@
 require('dotenv').config();
 const express = require('express');
-const stripe = require('stripe')//(process.env.STRIPE_SECRET_KEY); //STRIPE_SECRET_KEY to be added in .env
-
+const stripe = require('stripe')(process.env.STRIPE_SECRET_KEY); 
 const app = express();
 app.set('view engine', 'ejs');
 app.get('/', (req, res) => {
@@ -26,7 +25,7 @@ app.post('/checkout', async (req, res) => {
 });
 
 app.get('/success', (req, res) => {
-  res.send('Payment Successful');
+  res.render('success.ejs');
 });
 
 app.get('/cancel', (req, res) => {
