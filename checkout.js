@@ -1,6 +1,6 @@
 require('dotenv').config();
 const express = require('express');
-const stripe = require('stripe')(process.env.STRIPE_SECRET_KEY); //STRIPE_SECRET_KEY=sk_test_51S0TyX0kOIfEU4FjR8hCj9smA7AGWra98asi91B3C0FoYC46RxYqYj6SMp5zTNuFMhU0CPxRi1weABNNQ6P0fF8600x7NAaJGl
+const stripe = require('stripe')(process.env.STRIPE_SECRET_KEY); //STRIPE_SECRET_KEY to be added in .env
 
 const app = express();
 app.set('view engine', 'ejs');
